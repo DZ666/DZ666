@@ -22,4 +22,4 @@ Based in Bishkek (UTC+6).
 Most of my work is under NDA, so the code lives in company repositories.
 Happy to walk through the architecture on a call.
 
-**Contact:** Telegram @I_LICH
+**Contact:** Telegram @I_LICH · danililin858@gmail.com
